@@ -34,9 +34,15 @@ text_9: NIGHT
 text_star: SELECT
 text_pound: ENTER
 text_0: ''
+#labels of the stay and away keys
+text_stay: STAY
+text_away: AWAY
 
-#beep binary sensor. not implemented yet
+#beep text sensor. Shows and plays the number of beeps
 beep: bp_?
+#set to false for no sound
+sound: true
+sound_volume: 100
 
 vibration_duration: 5
 
@@ -48,7 +54,7 @@ style:
     --buttontextcolordark: "#03a9f4"
     --lcdbgcolordark: "#859c99"
     --lcdtextcolordark: "#222"
-    --sensoroffdark: "#303030"
+    --sensoroffdark: "#8a8a8a"
     --bordercolordark: "#333"
     --hovercolordark: "#444"
     --activecolordark: "#555"
@@ -60,7 +66,7 @@ style:
     --buttontextcolorlight: "#222"
     --lcdbgcolorlight: "#859c99"
     --lcdtextcolorlight: "#222"
-    --sensorofflight: "#ccc"
+    --sensorofflight: "#6b6b6b"
     --bordercolorlight: "#bbb"
     --hovercolorlight: "#c0c0c0"
     --activecolorlight: "#d0d0d0"

@@ -45,8 +45,11 @@ text_star: SELECT
 text_pound: ENTER
 text_0: ''
 
-#beep binary sensor. not implemented yet
+#beep text sensor. Shows and plays the number of beeps
 beep: bp_?
+#set to false for no sound
+sound: true
+sound_volume: 100
 
 #keypad display control options
 view_pad: true
@@ -79,24 +82,22 @@ style:
   --hovercolordark: "#303030"
   --focuscolordark: "#404040"
   --activecolordark: "#505050"
-  --sensorlabelcolordark: "#ff9800"
   --buttonbgcolordark: "#252525"
   --buttontextcolordark: "#03a9f4"
   --lcdbgcolordark: "#888"
   --lcdtextcolordark: "#000"
   --bordercolordark: "#555"
-  --sensoroffcolordark: "#333"
+  --sensoroffcolordark: "#8a8a8a"
 
   --hovercolorlight: "#eee"
   --focuscolorlight: "#ddd"
   --activecolorlight: "#999"
-  --sensorlabelcolorlight: "#222"
   --buttonbgcolorlight: "#859c99"
   --buttontextcolorlight: "#222"
   --lcdbgcolorlight: "#ccc"
   --lcdtextcolorlight: "#222"
   --bordercolorlight: "#898e94"
-  --sensoroffcolorlight: "#bbb"
+  --sensoroffcolorlight: "#6b6b6b"
 
 
 
