@@ -49,7 +49,6 @@ vibration_duration: 5
 #optional styling and colors for keypad if needed. 
 style:
     --maingrpbgcolordark: "#111"
-    --btngrpbgcolordark: "#111"
     --buttonbgcolordark: "#252525"
     --buttontextcolordark: "#03a9f4"
     --lcdbgcolordark: "#859c99"
@@ -60,8 +59,7 @@ style:
     --activecolordark: "#555"
     --focuscolordark: "#454545"
 
-    --maingrpbgcolorlight: "#ddd"
-    --btngrpbgcolorlight:  "whitesmoke"
+    --maingrpbgcolorlight: "#fff"
     --buttonbgcolorlight: "#d9dcdf"
     --buttontextcolorlight: "#222"
     --lcdbgcolorlight: "#859c99"
