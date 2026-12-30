@@ -1,0 +1,97 @@
+#Keypad for the DSC Classic panels, see https://github.com/Dilbert66/esphome-dscClassic
+#display line ids
+line_1: ln1_?
+line_2: ln2_?
+#sensor light labels
+status_A: READY
+status_B: ARMED
+status_C: TROUBLE
+
+#sensor associated binary_sensor id's
+#Enter the type_id of the binary status field.  
+#Replace the partition number with ? as it will be used to substitute for the active partition
+sensor_A: rdy_?
+sensor_B: arm_?
+sensor_C: tr
+
+
+#cmd button labels
+button_A: STAY
+button_B: AWAY
+button_C: NIGHT
+
+#button key cmds
+cmd_A: S
+cmd_B: W
+cmd_C: N
+#buttons A to D must be held for 2 seconds, unless you set this to false. For E to H it is off by default
+hold_A: true
+hold_B: true
+hold_C: true
+hold_D: true
+#hold_H: true
+
+
+#keypad number secondary function labels
+text_1: BYPASS
+text_2: SERV
+text_3: ALARMS
+text_4: CHIME
+text_5: CODES
+text_6: FUNC
+text_7: OUTP
+text_8: PROG
+text_9: NIGHT
+text_star: SELECT
+text_pound: ENTER
+text_0: ''
+
+#beep text sensor. Shows and plays the number of beeps
+beep: bp_?
+#set to false for no sound
+sound: true
+sound_volume: 100
+
+#keypad display control options
+view_pad: true
+view_display: true
+view_status: true
+view_status2: false
+view_bottom: false
+button_disabled_D: true
+button_left: false
+vibration_duration: 5
+
+#status icon configuration for sensors
+status_A_off_icon: mdi:circle-off-outline
+status_A_on_icon: mdi:check-circle
+status_A_color: green
+status_C_on_icon: mdi:alert
+status_C_off_icon: mdi:triangle-outline
+status_C_color: orange
+status_B_on_icon: mdi:shield-lock
+status_B_off_icon: mdi:shield-off-outline
+status_B_color: red
+
+
+#optional styling and colors for keypad if needed. 
+style:
+  --hovercolordark: "#303030"
+  --focuscolordark: "#404040"
+  --activecolordark: "#505050"
+  --buttonbgcolordark: "#252525"
+  --buttontextcolordark: "#03a9f4"
+  --lcdbgcolordark: "#888"
+  --lcdtextcolordark: "#000"
+  --bordercolordark: "#555"
+  --sensoroffcolordark: "#8a8a8a"
+
+  --hovercolorlight: "#eee"
+  --focuscolorlight: "#ddd"
+  --activecolorlight: "#999"
+  --buttonbgcolorlight: "#859c99"
+  --buttontextcolorlight: "#222"
+  --lcdbgcolorlight: "#ccc"
+  --lcdtextcolorlight: "#222"
+  --bordercolorlight: "#898e94"
+  --sensoroffcolorlight: "#6b6b6b"
