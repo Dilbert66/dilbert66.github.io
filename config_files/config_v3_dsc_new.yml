@@ -20,6 +20,13 @@ cmd_fire: F
 cmd_alert: A
 cmd_panic: P
 
+#these keys must be held for 2 seconds, unless you set this to false. Fire, alert and panic must always be held
+hold_stay: true
+hold_away: true
+hold_chime: true
+hold_reset: true
+hold_exit: true
+
 
 #keypad number secondary function labels
 text_1: BYPASS
