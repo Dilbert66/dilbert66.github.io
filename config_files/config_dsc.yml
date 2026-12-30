@@ -29,7 +29,11 @@ cmd_B: W
 cmd_C: N
 cmd_F: '<'
 cmd_G: '>'
-#set to true if a button must be held for 2 seconds, for example a panic button (hold_A to hold_H)
+#buttons A to D must be held for 2 seconds, unless you set this to false. For E to H it is off by default
+hold_A: true
+hold_B: true
+hold_C: true
+hold_D: true
 #hold_H: true
 
 
