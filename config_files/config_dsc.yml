@@ -29,6 +29,8 @@ cmd_B: W
 cmd_C: N
 cmd_F: '<'
 cmd_G: '>'
+#set to true if a button must be held for 2 seconds, for example a panic button (hold_A to hold_H)
+#hold_H: true
 
 
 #keypad number secondary function labels
